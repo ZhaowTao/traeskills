@@ -7,14 +7,19 @@
 - [Skills 技能](#skills-技能)
   - [1. codegen-diagram - 代码生成项目图表](#1-codegen-diagram---代码生成项目图表)
   - [2. codegen-doc - 代码生成项目文档](#2-codegen-doc---代码生成项目文档)
-  - [3. dev-workflow - 开发流程五步法](#3-dev-workflow---开发流程五步法)
-  - [4. drawio-diagram - Draw.io 图表生成](#4-drawio-diagram---drawio-图表生成)
-  - [5. md-report-summary - Markdown 周报/汇报/总结](#5-md-report-summary---markdown-周报汇报总结)
-  - [6. paper-write - 论文撰写辅助](#6-paper-write---论文撰写辅助)
-  - [7. pptgen-drawio - PPT 多页生成](#7-pptgen-drawio---ppt-多页生成)
-  - [8. skill-create - Skill 创建指南](#8-skill-create---skill-创建指南)
-  - [9. skill-prompt-convert - Skill 与 Prompt 互转](#9-skill-prompt-convert---skill-与-prompt-互转)
-  - [10. thesis-optimizer - 论文优化器](#10-thesis-optimizer---论文优化器)
+  - [3. chart-generator - 图表生成器](#3-chart-generator---图表生成器)
+  - [4. dev-workflow - 开发流程五步法](#4-dev-workflow---开发流程五步法)
+  - [5. drawio-diagram - Draw.io 图表生成](#5-drawio-diagram---drawio-图表生成)
+  - [6. md-report-summary - Markdown 周报/汇报/总结](#6-md-report-summary---markdown-周报汇报总结)
+  - [7. paper-write - 论文撰写辅助](#7-paper-write---论文撰写辅助)
+  - [8. pdf-reader - PDF阅读器](#8-pdf-reader---pdf阅读器)
+  - [9. ppt-generator - PPT生成器](#9-ppt-generator---ppt生成器)
+  - [10. pptgen-drawio - PPT 多页生成](#10-pptgen-drawio---ppt-多页生成)
+  - [11. skill-create - Skill 创建指南](#11-skill-create---skill-创建指南)
+  - [12. skill-prompt-convert - Skill 与 Prompt 互转](#12-skill-prompt-convert---skill-与-prompt-互转)
+  - [13. thesis-figures - 论文图表生成](#13-thesis-figures---论文图表生成)
+  - [14. thesis-optimizer - 论文优化器](#14-thesis-optimizer---论文优化器)
+  - [15. thesis-ppt - 答辩PPT生成](#15-thesis-ppt---答辩ppt生成)
 - [Agents 智能体](#agents-智能体)
   - [UI Designer - UI 设计师](#ui-designer---ui-设计师)
   - [Frontend Architect - 前端架构师](#frontend-architect---前端架构师)
@@ -78,7 +83,37 @@ Skills 是 Trae IDE 的核心功能之一，通过定义特定的工作流程和
 
 ---
 
-### 3. dev-workflow - 开发流程五步法
+### 3. chart-generator - 图表生成器
+
+**功能描述**：生成论文所需的学术图表，包括架构图、流程图、性能对比图等。
+
+**支持的图表类型**：
+| 图表类型 | 说明 |
+|----------|------|
+| 系统架构图 | 展示系统三层架构（数据层、服务层、展示层） |
+| 流程图 | 数据处理流程、系统工作流程 |
+| 性能对比图 | MAE、R²、RMSE等指标对比 |
+| 特征重要性图 | 显示各特征对预测的贡献度 |
+| 雷达图 | 多模型综合性能对比 |
+| ER图 | 数据库实体关系图 |
+| 序列图 | 系统交互序列 |
+
+**输出格式**：PNG图片（300 DPI，适合论文打印）
+
+**使用场景**：
+- 用户需要生成"论文图表"
+- 用户需要"系统架构图"
+- 用户需要"性能对比图"
+- 用户需要为答辩制作"可视化"
+
+**依赖安装**：
+```bash
+pip install matplotlib numpy
+```
+
+---
+
+### 4. dev-workflow - 开发流程五步法
 
 **功能描述**：完整的软件开发流程指导，覆盖从需求到 Bug 修复的全生命周期。
 
@@ -99,7 +134,7 @@ Skills 是 Trae IDE 的核心功能之一，通过定义特定的工作流程和
 
 ---
 
-### 4. drawio-diagram - Draw.io 图表生成
+### 5. drawio-diagram - Draw.io 图表生成
 
 **功能描述**：为深度学习模型、网络架构、算法流程等生成标准 Draw.io 格式图表。
 
@@ -117,7 +152,7 @@ Skills 是 Trae IDE 的核心功能之一，通过定义特定的工作流程和
 
 ---
 
-### 5. md-report-summary - Markdown 周报/汇报/总结
+### 6. md-report-summary - Markdown 周报/汇报/总结
 
 **功能描述**：生成高质量 Markdown 格式的周报、工作汇报、总结、介绍等文档。
 
@@ -136,7 +171,7 @@ Skills 是 Trae IDE 的核心功能之一，通过定义特定的工作流程和
 
 ---
 
-### 6. paper-write - 论文撰写辅助
+### 7. paper-write - 论文撰写辅助
 
 **功能描述**：本科与硕士学位论文全流程撰写辅助，覆盖从大纲审核到最终润色的完整流程。
 
@@ -156,7 +191,72 @@ Skills 是 Trae IDE 的核心功能之一，通过定义特定的工作流程和
 
 ---
 
-### 7. pptgen-drawio - PPT 多页生成
+### 8. pdf-reader - PDF阅读器
+
+**功能描述**：将PDF转换为图片和HTML预览，阅读PDF文档内容。
+
+**主要功能**：
+| 功能 | 说明 |
+|------|------|
+| PDF转图片 | 使用PyMuPDF将PDF每一页渲染为高清PNG图片（300 DPI） |
+| HTML预览 | 生成美观的HTML阅读界面，可在浏览器中查看所有页面 |
+| OCR识别 | 提取图片中的文字内容（需要安装Tesseract或使用在线工具） |
+
+**使用场景**：
+- 用户想要"阅读"PDF文件内容
+- 用户想要"查看"PDF里的内容
+- 用户想要将PDF转换为可编辑格式
+- 用户想要把PDF放到知识库
+
+**依赖安装**：
+```bash
+pip install pymupdf
+```
+
+**输出结构**：
+```
+project/
+├── raw_pdfs/                    # 原始PDF
+├── temp_images/                 # 转换的图片
+├── preview/                     # HTML预览
+└── final_docs/                  # 文档摘要
+```
+
+---
+
+### 9. ppt-generator - PPT生成器
+
+**功能描述**：生成学术答辩PPT，包括封面、目录、内容页、图表页、致谢页等。
+
+**支持的页面类型**：
+| 页面类型 | 内容 |
+|----------|------|
+| 封面页 | 论文标题、学校、作者、导师、日期 |
+| 目录页 | 展示答辩结构 |
+| 章节标题页 | 每章开始的章节页 |
+| 内容页 | 带要点列表的内容展示 |
+| 图片页 | 插入图表、截图等 |
+| 致谢页 | 结束页 |
+
+**设计风格**：
+- **classic** - 经典学术风格（深蓝+金色）
+- **modern** - 现代简约风格（可选扩展）
+- 16:9宽屏比例
+
+**使用场景**：
+- 论文"答辩"需要PPT
+- 学术"汇报"需要演示文稿
+- 需要"生成PPT"
+- 需要"制作答辩幻灯片"
+
+**依赖安装**：
+```bash
+pip install python-pptx
+```
+
+---
+
+### 10. pptgen-drawio - PPT 多页生成
 
 **功能描述**：根据论文或汇报内容生成多页 Draw.io 格式 PPT，自动导出为 `.pptx`。
 
@@ -177,7 +277,7 @@ Skills 是 Trae IDE 的核心功能之一，通过定义特定的工作流程和
 
 ---
 
-### 8. skill-create - Skill 创建指南
+### 11. skill-create - Skill 创建指南
 
 **功能描述**：指导用户创建高质量的 Trae Agent Skills。
 
@@ -198,7 +298,7 @@ skill-name/
 
 ---
 
-### 9. skill-prompt-convert - Skill 与 Prompt 互转
+### 12. skill-prompt-convert - Skill 与 Prompt 互转
 
 **功能描述**：在 Skill（SKILL.md）与 Prompt（聊天框指令）两种格式之间相互转换。
 
@@ -212,7 +312,35 @@ skill-name/
 
 ---
 
-### 10. thesis-optimizer - 论文优化器
+### 13. thesis-figures - 论文图表生成
+
+**功能描述**：生成论文图表，包括系统架构图和ER图。
+
+**支持的图表类型**：
+| 图表类型 | 说明 |
+|----------|------|
+| 系统架构图 | 四层架构（展示层、接口层、业务逻辑层、数据持久层） |
+| 数据库ER图 | 实体关系可视化，包含主键(PK)和外键(FK)标注 |
+
+**输出格式**：
+- 分辨率：150dpi
+- 格式：PNG
+- 背景：白色
+- 适合学术论文
+
+**依赖安装**：
+```bash
+pip install matplotlib numpy
+```
+
+**使用场景**：
+- 用户需要生成论文图表/图表
+- 用户需要系统架构图
+- 用户需要数据库ER图
+
+---
+
+### 14. thesis-optimizer - 论文优化器
 
 **功能描述**：论文 Word 文档的综合处理工具，支持格式优化、AI 痕迹去除、图表生成等。
 
@@ -222,6 +350,41 @@ skill-name/
 - 图表自动生成
 - 封面插入
 - PPT 生成
+
+---
+
+### 15. thesis-ppt - 答辩PPT生成
+
+**功能描述**：生成专业学术答辩PPT，使用 python-pptx 库。
+
+**PPT结构（10页）**：
+| 页码 | 内容 |
+|------|------|
+| 1 | 封面 - 论文标题和作者信息 |
+| 2 | 目录 - 大纲 |
+| 3 | 研究背景 - 问题和意义 |
+| 4 | 数据采集 - 爬虫和预处理 |
+| 5 | 模型构建 - 算法对比和结果 |
+| 6 | SHAP分析 - 可解释性 |
+| 7 | 系统实现 - 架构和模块 |
+| 8 | 创新点 - 关键贡献 |
+| 9 | 结论 - 总结和展望 |
+| 10 | 致谢 - 感谢和Q&A |
+
+**设计风格**：
+- 配色：深蓝(#1B2A4A) + 金色(#C9A84C)
+- 比例：16:9
+- 专业学术风格
+
+**依赖安装**：
+```bash
+pip install python-pptx
+```
+
+**使用场景**：
+- 用户需要生成答辩PPT
+- 用户需要论文答辩幻灯片
+- 用户提到"答辩PPT"或"defense slides"
 
 ---
 
@@ -371,7 +534,7 @@ skill-name/
 
 1. **克隆或下载本仓库**
    ```bash
-   git clone https://github.com/ZhaowTao/traeskllls.git
+   git clone https://github.com/ZhaowTao/traeskills.git
    ```
 
 2. **复制 Skills 到 Trae 配置目录**
@@ -379,13 +542,13 @@ skill-name/
    **Windows 系统**：
    ```powershell
    # 将 skills 文件夹复制到用户目录下的 .trae 文件夹
-   Copy-Item -Path "traeskllls\skills\*" -Destination "$env:USERPROFILE\.trae\skills\" -Recurse -Force
+   Copy-Item -Path "traeskills\skills\*" -Destination "$env:USERPROFILE\.trae\skills\" -Recurse -Force
    ```
 
    **macOS / Linux 系统**：
    ```bash
    # 将 skills 文件夹复制到用户目录下的 .trae 文件夹
-   cp -r traeskllls/skills/* ~/.trae/skills/
+   cp -r traeskills/skills/* ~/.trae/skills/
    ```
 
 3. **重启 Trae IDE** 使 Skills 生效
@@ -417,8 +580,10 @@ skill-name/
 ## 目录结构
 
 ```
-traeskllls/
+traeskills/
 ├── skills/                          # Skills 技能文件夹
+│   ├── chart-generator/             # 图表生成器
+│   │   └── SKILL.md
 │   ├── codegen-diagram/             # 代码生成项目图表
 │   │   ├── SKILL.md
 │   │   └── reference/
@@ -437,6 +602,10 @@ traeskllls/
 │   ├── paper-write/                 # 论文撰写辅助
 │   │   ├── SKILL.md
 │   │   └── reference/
+│   ├── pdf-reader/                  # PDF阅读器
+│   │   └── SKILL.md
+│   ├── ppt-generator/               # PPT生成器
+│   │   └── SKILL.md
 │   ├── pptgen-drawio/               # PPT 多页生成
 │   │   ├── SKILL.md
 │   │   ├── reference/
@@ -446,9 +615,13 @@ traeskllls/
 │   │   └── SKILL.md
 │   ├── skill-prompt-convert/        # Skill 与 Prompt 互转
 │   │   └── SKILL.md
-│   └── thesis-optimizer/            # 论文优化器
-│       ├── SKILL.md
-│       └── reference/
+│   ├── thesis-figures/              # 论文图表生成
+│   │   └── SKILL.md
+│   ├── thesis-optimizer/            # 论文优化器
+│   │   ├── SKILL.md
+│   │   └── reference/
+│   └── thesis-ppt/                  # 答辩PPT生成
+│       └── SKILL.md
 ├── settings/                        # 用户设置
 │   └── settings.json
 └── README.md                        # 本文件
