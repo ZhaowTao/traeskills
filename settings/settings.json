@@ -1,0 +1,7 @@
+{
+  "workbench.colorTheme": "Light",
+  "AI.toolcall.v2.command.allowList": "[\"cd\",\"D:\\\\anaconda\\\\python.exe\",\"D:\\\\anaconda\\\\Scripts\\\\activate.bat\",\"D:\\\\anaconda\\\\Scripts\\\\pip.exe\",\"D:/anaconda/python.exe\",\"D:/anaconda/Scripts/pip.exe\",\"$env:OMP_NUM_THREADS=\\\"1\\\"\",\"$env:MKL_NUM_THREADS=\\\"1\\\"\",\"$env:REQUESTS_CA_BUNDLE=\\\"\\\"\",\"$env:SSL_CERT_FILE=\\\"\\\"\",\"D:/anaconda/Scripts/conda.exe\",\"git\",\"python\",\"copy\",\"xcopy\",\"pip\",\"New-Item\",\"Copy-Item\",\"Set-Location\",\"Test-Path\",\"Get-Content\",\"Write-Output\",\"n\",\"echo\",\"Get-ChildItem\",\"print('\",\"analysis[\\\\\\\"style_score\\\\\\\"]\"]",
+  "workbench.editorAssociations": {
+    "*.docx": "default"
+  }
+}
