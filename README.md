@@ -18,6 +18,11 @@
     - [9. md-report-summary - Markdown周报/汇报](#9-md-report-summary---markdown周报汇报)
     - [10. skill-create - Skill创建指南](#10-skill-create---skill创建指南)
     - [11. skill-prompt-convert - Skill与Prompt互转](#11-skill-prompt-convert---skill与prompt互转)
+    - [12. academic-writing-assistant - 学术写作助手](#12-academic-writing-assistant---学术写作助手)
+    - [13. figure-generator - 图表生成器](#13-figure-generator---图表生成器)
+    - [14. md-to-docx-enhancer - Markdown转Word增强](#14-md-to-docx-enhancer---markdown转word增强)
+    - [15. thesis-format-checker - 论文格式检查](#15-thesis-format-checker---论文格式检查)
+    - [16. thesis-version-manager - 论文版本管理](#16-thesis-version-manager---论文版本管理)
 - [Agents 智能体](#agents-智能体)
 - [安装配置指南](#安装配置指南)
 - [目录结构](#目录结构)
@@ -189,6 +194,56 @@ pip install pymupdf
 
 ---
 
+#### 12. academic-writing-assistant - 学术写作助手
+
+**功能描述**：优化学术写作内容，降低AIGC检测率，优化学术用语，检查逻辑连贯性。
+
+**独特价值**：专门针对学术论文的润色工具，降低AIGC检测率。
+
+**触发关键词**：润色论文、降低AIGC、优化学术用语
+
+---
+
+#### 13. figure-generator - 图表生成器
+
+**功能描述**：生成论文所需的各类学术图表。
+
+**独特价值**：轻量级图表生成工具，支持多种图表类型。
+
+**支持的图表类型**：架构图、流程图、性能对比图、柱状图、折线图、饼图
+
+---
+
+#### 14. md-to-docx-enhancer - Markdown转Word增强
+
+**功能描述**：优化Markdown转Word过程，自动处理表格标题、图片标题、章节编号。
+
+**独特价值**：解决Markdown转Word的格式问题，适合论文排版。
+
+**触发关键词**：Markdown转Word、md转docx
+
+---
+
+#### 15. thesis-format-checker - 论文格式检查
+
+**功能描述**：自动检查论文中的图、表、参考文献格式。
+
+**独特价值**：确保论文格式符合学术规范，减少人工检查工作量。
+
+**触发关键词**：检查论文格式、图/表编号、参考文献格式
+
+---
+
+#### 16. thesis-version-manager - 论文版本管理
+
+**功能描述**：管理论文版本和变更记录，自动生成版本号、CHANGELOG。
+
+**独特价值**：追踪论文修改历史，方便版本控制和协作。
+
+**触发关键词**：提交新版本、生成CHANGELOG、对比版本
+
+---
+
 ## Agents 智能体
 
 以下是自定义的 Trae 智能体，点击链接可直接导入 Trae 中使用。
@@ -270,13 +325,35 @@ traeskills/
 │   ├── drawio-diagram/              # Draw.io图表生成
 │   ├── md-report-summary/           # Markdown周报/汇报
 │   ├── skill-create/                # Skill创建指南
-│   └── skill-prompt-convert/        # Skill与Prompt互转
+│   ├── skill-prompt-convert/        # Skill与Prompt互转
+│   ├── academic-writing-assistant/  # 学术写作助手
+│   ├── figure-generator/            # 图表生成器
+│   ├── md-to-docx-enhancer/         # Markdown转Word增强
+│   ├── thesis-format-checker/       # 论文格式检查
+│   └── thesis-version-manager/      # 论文版本管理
 └── README.md                        # 本文件
 ```
 
 ---
 
 ## 更新日志
+
+### 2026年3月27日 - 新增5个Skills
+
+**新增的 Skills**：
+| 新增 Skill | 功能描述 |
+|------------|---------|
+| `academic-writing-assistant` | 学术写作助手，降低AIGC检测率 |
+| `figure-generator` | 图表生成器，轻量级图表工具 |
+| `md-to-docx-enhancer` | Markdown转Word增强 |
+| `thesis-format-checker` | 论文格式检查 |
+| `thesis-version-manager` | 论文版本管理 |
+
+**更新说明**：
+- 新增 5 个论文相关 Skills
+- 总计：**16 个 Skills**
+
+---
 
 ### 2026年3月 - Skills 整合优化
 
@@ -292,7 +369,7 @@ traeskills/
 - 3个整合后的核心 skills：`thesis-figures`、`thesis-ppt`、`thesis-toolkit`
 - 8个独立 skills：`pdf-reader`、`codegen-diagram`、`codegen-doc`、`dev-workflow`、`drawio-diagram`、`md-report-summary`、`skill-create`、`skill-prompt-convert`
 
-**总计**：11 个 skills
+**总计**：16 个 skills
 
 ---
 
