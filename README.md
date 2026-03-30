@@ -23,6 +23,7 @@
     - [14. md-to-docx-enhancer - Markdown转Word增强](#14-md-to-docx-enhancer---markdown转word增强)
     - [15. thesis-format-checker - 论文格式检查](#15-thesis-format-checker---论文格式检查)
     - [16. thesis-version-manager - 论文版本管理](#16-thesis-version-manager---论文版本管理)
+    - [17. pdf-master - 全能PDF处理工具](#17-pdf-master---全能pdf处理工具)
 - [Agents 智能体](#agents-智能体)
 - [安装配置指南](#安装配置指南)
 - [目录结构](#目录结构)
@@ -244,6 +245,24 @@ pip install pymupdf
 
 ---
 
+#### 17. pdf-master - 全能PDF处理工具
+
+**功能描述**：全能PDF处理工具，支持PDF阅读、文本提取、表格提取、公式处理、PDF转Word、批量处理等所有功能。
+
+**独特价值**：整合所有PDF处理功能，针对中文文档和学术PDF深度优化。
+
+**核心功能**：
+- PDF阅读与预览（转图片、HTML预览）
+- 文本提取（分页、智能分段、编码修复）
+- 表格提取（自动识别、结构化导出）
+- 公式处理（公式检测、高清渲染）
+- PDF转Word（基础/高级转换、中文优化）
+- 批量处理（文件夹批量转换）
+
+**触发关键词**：PDF转Word、PDF阅读、提取文本、PDF处理
+
+---
+
 ## Agents 智能体
 
 以下是自定义的 Trae 智能体，点击链接可直接导入 Trae 中使用。
@@ -331,12 +350,26 @@ traeskills/
 │   ├── md-to-docx-enhancer/         # Markdown转Word增强
 │   ├── thesis-format-checker/       # 论文格式检查
 │   └── thesis-version-manager/      # 论文版本管理
+│   └── pdf-master/                  # 全能PDF处理工具
 └── README.md                        # 本文件
 ```
 
 ---
 
 ## 更新日志
+
+### 2026年3月30日 - 新增 pdf-master
+
+**新增的 Skills**：
+| 新增 Skill | 功能描述 |
+|------------|---------|
+| `pdf-master` | 全能PDF处理工具，整合PDF阅读、文本提取、表格提取、公式处理、PDF转Word、批量处理 |
+
+**更新说明**：
+- 新增全能PDF处理工具 pdf-master
+- 总计：**17 个 Skills**
+
+---
 
 ### 2026年3月27日 - 新增5个Skills
 
@@ -351,7 +384,7 @@ traeskills/
 
 **更新说明**：
 - 新增 5 个论文相关 Skills
-- 总计：**16 个 Skills**
+- 总计：**17 个 Skills**
 
 ---
 
